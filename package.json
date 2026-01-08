@@ -1,0 +1,14 @@
+{
+  "name": "electron-overlay-tool",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -b tsconfig.main.json tsconfig.renderer.json && node scripts/copy-assets.js",
+    "start": "npm run build && electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "rootDir": "app",
+    "outDir": "dist",
+    "lib": ["ES2022"]
+  },
+  "include": ["app/main/**/*.ts", "app/preload/**/*.ts", "app/shared/**/*.ts"]
+}
